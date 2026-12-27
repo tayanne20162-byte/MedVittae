@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedVittae – Materiais Hospitalares, Odontológicos e Laboratoriais</title>
+  <style>
+    :root {
+      --navy: #0f2544;
+      --green: #1e8e4e;
+      --gold-bg: #f8f3e3;
+      --gold-border: #e5d8b2;
+      --white: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--gold-bg); color: var(--text); line-height: 1.5; }
+    header {
+      background: var(--white);
+      border-bottom: 3px solid var(--green);
+      padding: 16px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+    .logo { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1.35rem; color: var(--navy); text-decoration: none; }
+    .logo-badge { background: var(--navy); color: var(--white); padding: 4px 8px; border-radius: 6px; font-size: 0.9rem; border: 2px solid var(--green); }
+    .logo span.green { color: var(--green); }
+    .btn-wpp {
+      background: var(--green);
+      color: var(--white);
+      text-decoration: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 40px 20px 28px;
+      text-align: center;
+    }
+    .hero h1 { color: var(--navy); font-size: 2rem; margin-bottom: 10px; }
+    .hero h1 span { color: var(--green); }
+    .hero p { color: var(--muted); max-width: 680px; margin: 0 auto 20px; font-size: 1.05rem; }
+    .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 24px; }
+    .tag { background: var(--white); border: 1px solid var(--gold-border); color: var(--navy); padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 10px 20px 50px; }
+    .section-title { color: var(--navy); font-size: 1.4rem; margin: 24px 0 16px; padding-bottom: 8px; border-bottom: 2px solid var(--gold-border); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--gold-border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 2px 6px rgba(15,37,68,0.05);
+    }
+    .card-badge { display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; color: var(--navy); background: #eef2f6; padding: 3px 8px; border-radius: 4px; margin-bottom: 10px; width: fit-content; }
+    .card h3 { color: var(--navy); font-size: 1.1rem; margin-bottom: 6px; }
+    .card p.desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 14px; }
+    .prices { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 8px; padding: 10px; margin-bottom: 14px; }
+    .price-row { display: flex; justify-content: space-between; font-size: 0.9rem; margin-bottom: 4px; }
+    .price-row:last-child { margin-bottom: 0; }
+    .price-pix { color: var(--green); font-weight: 700; }
+    .card .btn-wpp { width: 100%; justify-content: center; }
+    footer {
+      background: var(--navy);
+      color: var(--white);
+      text-align: center;
+      padding: 28px 20px;
+      margin-top: 30px;
+    }
+    footer p { font-size: 0.9rem; opacity: 0.9; margin-bottom: 6px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="#" class="logo">
+      <span class="logo-badge">MV</span>
+      Med<span class="green">Vittae</span>
+    </a>
+    <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20MedVittae%20e%20gostaria%20de%20um%20or%C3%A7amento." target="_blank" class="btn-wpp">
+      WhatsApp
+    </a>
+  </header>
+
+  <section class="hero">
+    <h1>Med<span>Vittae</span> – Cuidando de você com qualidade e confiança!</h1>
+    <p>Materiais hospitalares, odontológicos, para clínicas e laboratórios em Fortaleza – CE. Atendimento ágil e orçamento direto pelo WhatsApp.</p>
+    <div class="tags">
+      <span class="tag">Linha Hospitalar</span>
+      <span class="tag">Odontologia</span>
+      <span class="tag">Clínicas</span>
+      <span class="tag">Laboratórios</span>
+    </div>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">Catálogo em Destaque</h2>
+    <div class="grid">
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Diagnóstico & ECG</span>
+          <h3>Papel para ECG 215 x 30 Bionet</h3>
+          <p class="desc">Rolo termossensível milimetrado com alta nitidez de impressão.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 62,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 59,80</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Papel%20para%20ECG%20215x30%20Bionet." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Diagnóstico & ECG</span>
+          <h3>Gel para ECG 250g Fortsan (cx c/12)</h3>
+          <p class="desc">Alta condutividade, pH neutro, não gorduroso e fácil remoção.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 72,46</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 68,84</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Gel%20para%20ECG%20250g%20Fortsan." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Diagnóstico & ECG</span>
+          <h3>Eletrodo ECG Adulto Maxicor (pcte c/450)</h3>
+          <p class="desc">Espuma adesiva, gel sólido e pino de engate metálico.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 145,20</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 135,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Eletrodo%20ECG%20Adulto%20Maxicor." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Hospitalar</span>
+          <h3>Kit Hospitalar Descartável Completo</h3>
+          <p class="desc">Óculos de proteção, avental cirúrgico, lençol descartável em rolo e kits Medix.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 99,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 89,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Kit%20Hospitalar%20Descart%C3%A1vel%20Completo." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Hospitalar</span>
+          <h3>Kit White Hospitalar Descartável</h3>
+          <p class="desc">Touca sanfonada, máscara tripla, luva s/ pó, lençol c/ elástico e luva nitrílica.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 74,91</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 66,58</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Kit%20White%20Hospitalar%20Descart%C3%A1vel." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Ortopedia & Mobilidade</span>
+          <h3>Órtese Longa Comfort Air c/ Polegar</h3>
+          <p class="desc">Imobilização anatômica e confortável para punho e polegar.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 94,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 84,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20na%20%C3%93rtese%20Longa%20Comfort%20Air." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Ortopedia & Mobilidade</span>
+          <h3>Bengala Regulável Preta ALO</h3>
+          <p class="desc">Mais estabilidade e segurança ao caminhar.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 44,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 42,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Bengala%20Regul%C3%A1vel%20Preta%20ALO." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Ortopedia & Mobilidade</span>
+          <h3>Borracha para Muleta 3/4 Mercur</h3>
+          <p class="desc">Ponteira canadense cinza modelo BC1538-CZ.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 26,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 25,55</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Borracha%20para%20Muleta%203%2F4%20Mercur." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Monitoramento & Cuidados</span>
+          <h3>Aparelho de Glicemia On Call Plus II</h3>
+          <p class="desc">Resultado em 5 segundos, memória para 300 testes e visor amplo.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 69,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 64,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Aparelho%20de%20Glicemia%20On%20Call%20Plus%20II." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Cuidados Pessoais</span>
+          <h3>Absorvente Urinário Masculino DryMan</h3>
+          <p class="desc">Conforto, discrição e segurança no dia a dia.</p>
+          <div class="prices">
+            <div class="price-row"><span>Cartão:</span><strong>R$ 69,90</strong></div>
+            <div class="price-row"><span>Pix:</span><span class="price-pix">R$ 64,90</span></div>
+          </div>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Absorvente%20Urin%C3%A1rio%20Masculino%20DryMan." target="_blank" class="btn-wpp">Pedir no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Clínico & Odontologia</span>
+          <h3>Otoscópio Pocket Junior 22840 Welch Allyn</h3>
+          <p class="desc">Uso clínico e diagnóstico, acompanha estojo e espéculos.</p>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20do%20Otosc%C3%B3pio%20Pocket%20Junior%20Welch%20Allyn." target="_blank" class="btn-wpp">Consultar no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Odontologia</span>
+          <h3>Resina Composta Fluida YFLOW 2.5g</h3>
+          <p class="desc">Alta fluidez e precisão para uso clínico e consultório.</p>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20Resina%20Composta%20Fluida%20YFLOW." target="_blank" class="btn-wpp">Consultar no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Odontologia</span>
+          <h3>Discos Praxis TDV – Acabamento e Polimento</h3>
+          <p class="desc">Kit odontológico completo com alta precisão e durabilidade.</p>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20dos%20Discos%20Praxis%20TDV." target="_blank" class="btn-wpp">Consultar no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Compressão & Circulação</span>
+          <h3>Meias de Compressão Venosan Comfortline</h3>
+          <p class="desc">Uso médico e terapêutico para circulação e conforto.</p>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20das%20Meias%20de%20Compress%C3%A3o%20Venosan." target="_blank" class="btn-wpp">Consultar no WhatsApp</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <span class="card-badge">Clínico & Ginecológico</span>
+          <h3>Pinça Descartável Não Estéril Vagispec</h3>
+          <p class="desc">Prática e segura para uso clínico e consultório.</p>
+        </div>
+        <a href="https://wa.me/5585999084593?text=Ol%C3%A1!%20Quero%20saber%20o%20valor%20da%20Pin%C3%A7a%20Descart%C3%A1vel%20Vagispec." target="_blank" class="btn-wpp">Consultar no WhatsApp</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>MedVittae</strong> – Materiais Odontológicos, Hospitalares, para Clínicas e Laboratórios</p>
+    <p>Fortaleza – CE | WhatsApp: (85) 99908-4593</p>
+  </footer>
+
+</body>
+</html>
